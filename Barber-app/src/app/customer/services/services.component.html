@@ -1,0 +1,56 @@
+<form [formGroup]="serviceForm" (ngSubmit)="submit()">
+
+  <!-- CATEGORY -->
+  <div class="form-group">
+    <label>Category</label>
+    <select formControlName="category">
+      <option value="">-- Select Category --</option>
+      <option value="men">Men</option>
+      <option value="women">Women</option>
+      <option value="wedding">Wedding</option>
+    </select>
+  </div>
+
+  <!-- MEN -->
+  <div class="form-group" *ngIf="selectedCategory === 'men'">
+    <label>Men Services</label>
+    <select formControlName="service">
+      <option value="">-- Select Service --</option>
+      <option *ngFor="let s of menServices" [value]="s.name">
+        {{ s.name }}
+      </option>
+    </select>
+  </div>
+
+  <!-- WOMEN -->
+  <div class="form-group" *ngIf="selectedCategory === 'women'">
+    <label>Women Services</label>
+    <select formControlName="service">
+      <option value="">-- Select Service --</option>
+      <option *ngFor="let s of womenServices" [value]="s.name">
+        {{ s.name }}
+      </option>
+    </select>
+  </div>
+
+  <!-- WEDDING -->
+  <div class="form-group" *ngIf="selectedCategory === 'wedding'">
+    <label>Wedding Services</label>
+    <select formControlName="service">
+      <option value="">-- Select Service --</option>
+      <option *ngFor="let s of weddingServices" [value]="s.name">
+        {{ s.name }}
+      </option>
+    </select>
+  </div>
+
+  <!-- PRICE DISPLAY -->
+  <div class="price-box" *ngIf="selectedPrice">
+    <strong>Price:</strong> ₹ {{ selectedPrice }}
+  </div>
+
+  <button type="submit" [disabled]="!serviceForm.valid">
+    Continue
+  </button>
+
+</form>

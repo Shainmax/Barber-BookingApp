@@ -1,0 +1,131 @@
+<div class="container mt-4">
+  <div class="card shadow">
+    <div class="card-header bg-dark text-white text-center">
+      <h5 class="p-2">Service Management</h5>
+    </div>
+
+    <div class="card-body">
+     
+      <ul ngbNav #nav="ngbNav" class="nav nav-tabs mb-3">
+       
+        <li ngbNavItem>
+          <button ngbNavLink>Add </button>
+          <ng-template ngbNavContent>
+            <form [formGroup]="serviceform" (ngSubmit)="onSubmit()">
+              <input type="hidden" formControlName="id">
+
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  formControlName="nm"
+                  placeholder="Enter service name"
+                  [ngClass]="{'is-invalid': controle['nm']?.invalid && (controle['nm']?.dirty || controle['nm']?.touched)}"
+                >
+                <div class="invalid-feedback">Service name is required</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Rate (₹)</label>
+                <input
+                  type="number"
+                  class="form-control"
+                  formControlName="rate"
+                  placeholder="Enter service rate"
+                  [ngClass]="{'is-invalid': controle['rate']?.invalid && (controle['rate']?.dirty || controle['rate']?.touched)}"
+                >
+                <div class="invalid-feedback">Rate is required and must be greater than 0</div>
+              </div>
+
+              <div class="d-grid d-md-flex gap-2 justify-content-md-end">
+                <button type="submit" class="btn btn-primary" [disabled]="serviceform.invalid">
+                  Save
+                </button>
+                <button type="button" class="btn btn-outline-secondary" (click)="resetForm()">Reset</button>
+              </div>
+            </form>
+          </ng-template>
+        </li>
+
+       
+        <li ngbNavItem>
+          <button ngbNavLink>Details</button>
+          <ng-template ngbNavContent>
+            <table class="table table-bordered table-hover">
+              <thead class="table-dark">
+                <tr>
+                  <th>Name</th>
+                  <th>Rate (₹)</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let service of services">
+                  <td>{{ service.nm }}</td>
+                  <td>{{ service.rate | number:'1.2-2' }}</td>
+                  <td>
+                    <button class="btn btn-sm btn-primary me-2" (click)="openEditModal(serviceModal, service)">
+                      Edit
+                    </button>
+                    <button class="btn btn-sm btn-danger" (click)="deleteService(service.id)">
+                      Delete
+                    </button>
+                  </td>
+                </tr>
+                <tr *ngIf="services.length === 0">
+                  <td colspan="3" class="text-center">No services found.</td>
+                </tr>
+              </tbody>
+            </table>
+          </ng-template>
+        </li>
+      </ul>
+
+   
+      <div [ngbNavOutlet]="nav" class="mt-3"></div>
+    </div>
+  </div>
+</div>
+
+
+<ng-template #serviceModal let-modal>
+  <div class="modal-header">
+    <h5 class="modal-title">Edit Service</h5>
+    <button type="button" class="btn-close" aria-label="Close" (click)="modal.dismiss()"></button>
+  </div>
+  <div class="modal-body">
+    <form [formGroup]="serviceform" (ngSubmit)="onSubmit(); modal.close()">
+      <input type="hidden" formControlName="id">
+
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="nm"
+          placeholder="Enter service name"
+          [ngClass]="{'is-invalid': controle['nm']?.invalid && (controle['nm']?.dirty || controle['nm']?.touched)}"
+        >
+        <div class="invalid-feedback">Service name is required</div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Rate (₹)</label>
+        <input
+          type="number"
+          class="form-control"
+          formControlName="rate"
+          placeholder="Enter service rate"
+          [ngClass]="{'is-invalid': controle['rate']?.invalid && (controle['rate']?.dirty || controle['rate']?.touched)}"
+        >
+        <div class="invalid-feedback">Rate is required and must be greater than 0</div>
+      </div>
+
+      <div class="d-grid d-md-flex gap-2 justify-content-md-end">
+        <button type="submit" class="btn btn-primary" [disabled]="serviceform.invalid">Update</button>
+        <button type="button" class="btn btn-outline-secondary" (click)="modal.dismiss()">Cancel</button>
+      </div>
+    </form>
+  </div>
+</ng-template>

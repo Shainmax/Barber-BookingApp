@@ -1,0 +1,123 @@
+<div class="container mt-4">
+  <div class="card shadow">
+    <div class="card-header bg-dark text-white text-center">
+      <h5 class="mb-0">Employees Management</h5>
+    </div>
+
+    <div class="card-body">
+
+
+      <ul ngbNav #nav="ngbNav" class="nav nav-tabs mb-3">
+
+  
+        <li ngbNavItem>
+          <button ngbNavLink>Add</button>
+          <ng-template ngbNavContent>
+
+            <form [formGroup]="employeeForm" (ngSubmit)="saveEmployee()">
+
+              <input type="hidden" formControlName="id">
+
+              <div class="mb-3">
+                <label class="form-label">Employee Name</label>
+                <input class="form-control" formControlName="nm">
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" formControlName="password">
+              </div>
+              
+
+
+              <div class="text-end">
+                <button class="btn btn-primary">Save</button>
+                <button type="button" class="btn btn-secondary ms-2" (click)="resetForm()">Reset</button>
+              </div>
+
+            </form>
+
+          </ng-template>
+        </li>
+
+        <li ngbNavItem>
+          <button ngbNavLink>Details</button>
+          <ng-template ngbNavContent>
+
+            <table class="table table-striped">
+              <thead class="table-dark">
+                <tr>
+                  <th>Name</th>
+                  <th>Role</th>
+                  <th width="180">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let emp of employees">
+                  <td>{{ emp.username }}</td>
+                  <td>{{ emp.role }}</td>
+                  <td>
+                    <button class="btn btn-sm btn-primary me-1" (click)="openEditModal(emp, editModal)">
+                      Edit
+                    </button>
+                    <button class="btn btn-sm btn-danger" (click)="deleteEmployee(emp.id)">
+                      Delete
+                    </button>
+                  </td>
+                </tr>
+
+                <tr *ngIf="employees.length === 0">
+                  <td colspan="3" class="text-center text-muted">
+                    No employees found
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+          </ng-template>
+        </li>
+
+      </ul>
+
+      <div [ngbNavOutlet]="nav"></div>
+    </div>
+  </div>
+</div>
+
+
+<ng-template #editModal let-modal>
+  <div class="modal-header bg-dark text-white">
+    <h5 class="modal-title">Edit Employee</h5>
+    <button class="btn-close btn-close-white" (click)="modal.dismiss()"></button>
+  </div>
+
+  <form [formGroup]="employeeForm" (ngSubmit)="saveEmployee()">
+    <div class="modal-body">
+
+      <input type="hidden" formControlName="id">
+
+      <div class="mb-3">
+        <label>Name</label>
+        <input class="form-control" formControlName="nm">
+      </div>
+
+      <div class="mb-3">
+        <label>Password</label>
+        <input type="password" class="form-control" formControlName="password">
+      </div>
+
+      <div class="mb-3">
+        <label>Role</label>
+        <select class="form-select" formControlName="Role">
+          <option *ngFor="let r of roles" [value]="r">{{ r }}</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn btn-primary">Update</button>
+      <button type="button" class="btn btn-secondary" (click)="modal.dismiss()">Cancel</button>
+    </div>
+  </form>
+</ng-template>

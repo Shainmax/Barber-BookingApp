@@ -1,0 +1,21 @@
+<div class="col-md-12">
+  <div class="dashboard">
+
+    <div class="col-md-12 text-center">
+      <h2 class="dashboard-title">
+        Welcome, {{ userName }}
+      </h2>
+    </div>
+    <!-- Cards Container -->
+    <div class="cards">
+
+      <!-- Single Card -->
+      <div class="card" *ngFor="let card of cards">
+        <h3 class="card-title">{{ card.title }}</h3>
+        <p class="card-value">{{ card.value }}</p>
+      </div>
+
+    </div>
+
+  </div>
+</div>

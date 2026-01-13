@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project\\Dashboard-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|e:\\project\\dashboard-api\\dashboard-api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|solutionrelative:dashboard-api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|e:\\project\\dashboard-api\\dashboard-api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|solutionrelative:dashboard-api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|e:\\project\\dashboard-api\\dashboard-api\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|solutionrelative:dashboard-api\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|e:\\project\\dashboard-api\\dashboard-api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|solutionrelative:dashboard-api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|e:\\project\\dashboard-api\\dashboard-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|solutionrelative:dashboard-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|e:\\project\\dashboard-api\\dashboard-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49D60695-70E0-48C8-8AEB-07B5E96CAE86}|Dashboard-api\\Dashboard-api.csproj|solutionrelative:dashboard-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "E:\\project\\Dashboard-api\\Dashboard-api\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Dashboard-api\\Controllers\\BookingsController.cs",
+              "ToolTip": "E:\\project\\Dashboard-api\\Dashboard-api\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Dashboard-api\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswB8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:24:36.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "E:\\project\\Dashboard-api\\Dashboard-api\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "Dashboard-api\\Controllers\\ServicesController.cs",
+              "ToolTip": "E:\\project\\Dashboard-api\\Dashboard-api\\Controllers\\ServicesController.cs*",
+              "RelativeToolTip": "Dashboard-api\\Controllers\\ServicesController.cs*",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwC4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T10:23:12.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\project\\Dashboard-api\\Dashboard-api\\Entity\\Employee.cs",
+              "RelativeDocumentMoniker": "Dashboard-api\\Entity\\Employee.cs",
+              "ToolTip": "E:\\project\\Dashboard-api\\Dashboard-api\\Entity\\Employee.cs",
+              "RelativeToolTip": "Dashboard-api\\Entity\\Employee.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wBMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T10:20:41.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\project\\Dashboard-api\\Dashboard-api\\appsettings.json",
+              "RelativeDocumentMoniker": "Dashboard-api\\appsettings.json",
+              "ToolTip": "E:\\project\\Dashboard-api\\Dashboard-api\\appsettings.json",
+              "RelativeToolTip": "Dashboard-api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T09:46:31.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\project\\Dashboard-api\\Dashboard-api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Dashboard-api\\appsettings.Development.json",
+              "ToolTip": "E:\\project\\Dashboard-api\\Dashboard-api\\appsettings.Development.json",
+              "RelativeToolTip": "Dashboard-api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T09:46:27.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\project\\Dashboard-api\\Dashboard-api\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Dashboard-api\\Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\project\\Dashboard-api\\Dashboard-api\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Dashboard-api\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T06:11:09.853Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

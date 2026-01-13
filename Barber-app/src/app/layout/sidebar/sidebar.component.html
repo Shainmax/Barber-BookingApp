@@ -1,0 +1,30 @@
+<div class="sidebar" [class.closed]="!isOpen">
+  <ng-content></ng-content>
+
+  <!-- ADMIN -->
+  <div *ngIf="isAdmin()">
+ <a routerLink="/dashboard/service" routerLinkActive="active" class="d-block">
+  Services
+</a>
+
+<a routerLink="/dashboard/employees" routerLinkActive="active" class="d-block">
+  Employees
+</a>
+  </div>
+
+<!-- Customer Sidebar -->
+<!-- <div class="sidebar" *ngIf="isCustomer()">
+  <a routerLink="/customer/booking-history" routerLinkActive="active">Booking History</a>
+  <a routerLink="/customer/reschedule" routerLinkActive="active">Reschedule</a>
+  <a routerLink="/customer/cancel" routerLinkActive="active">Cancel</a>
+  <a routerLink="/customer/services" routerLinkActive="active">Services</a>
+  <a routerLink="/customer/notifications" routerLinkActive="active">Notifications</a>
+</div> -->
+
+ <!-- Barber Sidebar  -->
+<!-- <div class="sidebar" *ngIf="isBarber()">
+  <a routerLink="/barber/daily-schedule" routerLinkActive="active">Daily Schedule</a>
+  <a routerLink="/barber/appointments" routerLinkActive="active">Appointment Details</a>
+  <a routerLink="/barber/status" routerLinkActive="active">Status Toggle</a>
+  <a routerLink="/barber/availability" routerLinkActive="active">Personal Availability</a>
+</div>  -->
